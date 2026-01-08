@@ -1,0 +1,22 @@
+class VariableIssue {
+    public static void main(String[], args) {
+        System.out.println("問題1, 答え　3");
+        System.out.println("問題2, 答え　2");
+        System.out.println("問題3, 答え　4");
+        System.out.println("問題4, 答え　3");
+
+        class Question5 {
+            class Hello {
+                public static void main(String[], args) {
+                    String a;
+                    int b;
+
+                    a = "hello";
+                    b = 5;
+
+                    System.out.println(a, b);
+                }
+            }
+        }
+    }
+}
