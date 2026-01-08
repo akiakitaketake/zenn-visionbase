@@ -5,6 +5,6 @@ class {
     System.out.println("問題2, 答え　4");
     System.out.println("問題3, 答え　3");
     System.out.println("問題4, 答え　1");
-    System.out.println("問題5, 答え　3,4");
+    System.out.println("問題5, 答え　2,3,4");
   }
 }
